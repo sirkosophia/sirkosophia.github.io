@@ -355,11 +355,13 @@
     <p class="pub-summary"><strong>V-GIFT</strong> turns SSL tasks into visual instruction tuning data for MLLMs, added during the instruction tuning stage. Even a small amount of visually grounded SSL-style supervision can go a long way toward unlocking better visual capabilities in MLLMs.</p>
     <div class="pub-links"><a class="pbtn" href="https://arxiv.org/abs/2604.12966"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a><a class="pbtn" href="https://github.com/sirkosophia/V-GIFT"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a><a class="pbtn" href="https://huggingface.co/SophiaSirko/V-GIFT_llava_v1.5_vicuna7b"><span class="hf" aria-hidden="true">🤗</span>Models</a><button type="button" class="pbtn toggle" data-target="bib" aria-expanded="false"><i class="ph ph-quotes" aria-hidden="true"></i>BibTeX</button><button type="button" class="pbtn toggle" data-target="abs" aria-expanded="false"><i class="ph ph-text-align-left" aria-hidden="true"></i>Abstract<i class="ph ph-caret-down chev" aria-hidden="true"></i></button></div>
     <div class="reveal" data-kind="abs" hidden><p>Multimodal large language models (MLLMs) perform well on many vision-language tasks but often struggle with vision-centric problems that require fine-grained visual perception. Recent evidence suggests that this limitation arises not from weak visual representations, but from under-utilization of visual information during instruction tuning, where many tasks can be partially solved using language priors alone. We propose a simple and lightweight approach that augments visual instruction tuning with a small number of visually grounded self-supervised tasks expressed as natural language instructions. By reformulating classical self-supervised pretext tasks, such as rotation prediction, color matching, and cross-view correspondence, as image-instruction-response triplets, we introduce supervision that cannot be solved without relying on visual evidence. Our approach requires no human annotations, no architectural modifications, and no additional training stages. Across multiple models, training regimes, and benchmarks, injecting only a small fraction (3-10%) of such visually grounded instructions consistently improves performance on vision-centric evaluations. Our findings highlight instruction tuning with visually grounded SSL tasks as a powerful lever for improving visual perception in MLLMs through simple adjustments to the training data distribution. Code available at: https://github.com/sirkosophia/V-GIFT</p></div>
-    <div class="reveal" data-kind="bib" hidden><button type="button" class="copy">Copy</button><pre>@article{sirko2026boosting,
-  title={Boosting Visual Instruction Tuning with Self-Supervised Guidance},
-  author={Sirko-Galouchenko, Sophia and Wysoczanska, Monika and Bursuc, Andrei and Thome, Nicolas and Gidaris, Spyros},
-  journal={arXiv preprint arXiv:2604.12966},
-  year={2026}
+    <div class="reveal" data-kind="bib" hidden><button type="button" class="copy">Copy</button><pre>@inproceedings{
+sirko-galouchenko2026vgift,
+title={V-{GIFT}: Boosting Visual Instruction Tuning with Self-Supervised Guidance},
+author={Sophia Sirko-Galouchenko and Monika Wysocza{\&#x27;n}ska and Andrei Bursuc and Nicolas THOME and Spyros Gidaris},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=qA87deiifn}
 }</pre></div>
   </div>
 </article>
